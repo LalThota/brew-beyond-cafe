@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Brew & Beyond | Specialty Coffee Shop in Bhimavaram</title>
+    <meta name="description" content="Brew & Beyond is Bhimavaram's premier specialty coffee shop. Artisan coffee, fresh food, cozy ambience. Visit us or order online.">
+    <meta name="keywords" content="coffee shop Bhimavaram, café Bhimavaram, specialty coffee Andhra Pradesh, Brew and Beyond">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Brew & Beyond | Coffee Shop">
+    <meta property="og:description" content="Artisan coffee & cozy ambience in Bhimavaram, AP">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&q=80&w=1200">
+    <meta property="og:url" content="https://brewandbeyond.in">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&family=Josefin+Sans:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS.js CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/924/924514.png">
+</head>
+<body id="home">
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <h1 class="logo">Brew & Beyond</h1>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+        <div class="preloader-split top"></div>
+        <div class="preloader-split bottom"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <a href="#home" class="logo glow-logo">Brew & Beyond</a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="btn btn-reserve pulse nav-cta">Reserve a Table</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <a href="#contact" class="btn btn-reserve pulse nav-cta-mobile">Reserve</a>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav">
+        <div class="close-btn">&times;</div>
+        <ul class="mobile-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact" class="btn btn-reserve pulse" style="margin-top: 20px; width: 80%;">Reserve a Table</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg parallax-bg" style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=1920');" data-speed="0.3"></div>
+        <div class="hero-overlay-grain"></div>
+        <div class="hero-content">
+            <span class="label" data-aos="reveal">Specialty Coffee Shop</span>
+            <h1 id="hero-title" class="split-words">Every Cup Tells A Story</h1>
+            <p class="fade-in-up">Crafted with care, served with warmth. <br> Your neighborhood specialty coffee experience.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn btn-primary shimmer">Order Now</a>
+                <a href="#about" class="btn btn-outline shimmer">Learn More</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+
+        <!-- Coffee Steam Effect -->
+        <div class="steam-container">
+            <div class="steam-wisp"></div>
+            <div class="steam-wisp"></div>
+            <div class="steam-wisp"></div>
+            <div class="steam-wisp"></div>
+        </div>
+
+        <!-- Coffee Bean Floating Elements -->
+        <div class="beans-container">
+            <svg class="coffee-bean" viewBox="0 0 24 24" style="--size: 16px; --delay: 0s; --speed: 15s; left: 15%; top: 20%;"><path fill="#C8963E" d="M12,2c-2.2,0-4,1.8-4,4c0,1.1,0.4,2.1,1.1,2.8C6.9,9.8,5,12.2,5,15c0,3.9,3.1,7,7,7s7-3.1,7-7c0-2.8-1.9-5.2-4.1-6.2C15.6,8.1,16,7.1,16,6C16,3.8,14.2,2,12,2z M12,4c1.1,0,2,0.9,2,2s-0.9,2-2,2s-2-0.9-2-2S10.9,4,12,4z M12,20c-2.8,0-5-2.2-5-5c0-2.1,1.7-3.9,3.8-4.8c0.4,0.3,0.8,0.5,1.2,0.7V11h0.2v-0.1c0.4,0.1,0.8,0.1,1.2,0.1c2.1,0,3.8,1.7,3.8,3.8C17,17.8,14.8,20,12,20z"/></svg>
+            <svg class="coffee-bean" viewBox="0 0 24 24" style="--size: 12px; --delay: 3s; --speed: 20s; left: 45%; top: 40%;"><path fill="#C8963E" d="M12,2c-2.2,0-4,1.8-4,4c0,1.1,0.4,2.1,1.1,2.8C6.9,9.8,5,12.2,5,15c0,3.9,3.1,7,7,7s7-3.1,7-7c0-2.8-1.9-5.2-4.1-6.2C15.6,8.1,16,7.1,16,6C16,3.8,14.2,2,12,2z M12,4c1.1,0,2,0.9,2,2s-0.9,2-2,2s-2-0.9-2-2S10.9,4,12,4z M12,20c-2.8,0-5-2.2-5-5c0-2.1,1.7-3.9,3.8-4.8c0.4,0.3,0.8,0.5,1.2,0.7V11h0.2v-0.1c0.4,0.1,0.8,0.1,1.2,0.1c2.1,0,3.8,1.7,3.8,3.8C17,17.8,14.8,20,12,20z"/></svg>
+            <svg class="coffee-bean" viewBox="0 0 24 24" style="--size: 20px; --delay: 7s; --speed: 18s; left: 75%; top: 15%;"><path fill="#C8963E" d="M12,2c-2.2,0-4,1.8-4,4c0,1.1,0.4,2.1,1.1,2.8C6.9,9.8,5,12.2,5,15c0,3.9,3.1,7,7,7s7-3.1,7-7c0-2.8-1.9-5.2-4.1-6.2C15.6,8.1,16,7.1,16,6C16,3.8,14.2,2,12,2z M12,4c1.1,0,2,0.9,2,2s-0.9,2-2,2s-2-0.9-2-2S10.9,4,12,4z M12,20c-2.8,0-5-2.2-5-5c0-2.1,1.7-3.9,3.8-4.8c0.4,0.3,0.8,0.5,1.2,0.7V11h0.2v-0.1c0.4,0.1,0.8,0.1,1.2,0.1c2.1,0,3.8,1.7,3.8,3.8C17,17.8,14.8,20,12,20z"/></svg>
+            <svg class="coffee-bean" viewBox="0 0 24 24" style="--size: 14px; --delay: 10s; --speed: 25s; left: 25%; top: 70%;"><path fill="#C8963E" d="M12,2c-2.2,0-4,1.8-4,4c0,1.1,0.4,2.1,1.1,2.8C6.9,9.8,5,12.2,5,15c0,3.9,3.1,7,7,7s7-3.1,7-7c0-2.8-1.9-5.2-4.1-6.2C15.6,8.1,16,7.1,16,6C16,3.8,14.2,2,12,2z M12,4c1.1,0,2,0.9,2,2s-0.9,2-2,2s-2-0.9-2-2S10.9,4,12,4z M12,20c-2.8,0-5-2.2-5-5c0-2.1,1.7-3.9,3.8-4.8c0.4,0.3,0.8,0.5,1.2,0.7V11h0.2v-0.1c0.4,0.1,0.8,0.1,1.2,0.1c2.1,0,3.8,1.7,3.8,3.8C17,17.8,14.8,20,12,20z"/></svg>
+            <svg class="coffee-bean" viewBox="0 0 24 24" style="--size: 18px; --delay: 15s; --speed: 12s; left: 85%; top: 60%;"><path fill="#C8963E" d="M12,2c-2.2,0-4,1.8-4,4c0,1.1,0.4,2.1,1.1,2.8C6.9,9.8,5,12.2,5,15c0,3.9,3.1,7,7,7s7-3.1,7-7c0-2.8-1.9-5.2-4.1-6.2C15.6,8.1,16,7.1,16,6C16,3.8,14.2,2,12,2z M12,4c1.1,0,2,0.9,2,2s-0.9,2-2,2s-2-0.9-2-2S10.9,4,12,4z M12,20c-2.8,0-5-2.2-5-5c0-2.1,1.7-3.9,3.8-4.8c0.4,0.3,0.8,0.5,1.2,0.7V11h0.2v-0.1c0.4,0.1,0.8,0.1,1.2,0.1c2.1,0,3.8,1.7,3.8,3.8C17,17.8,14.8,20,12,20z"/></svg>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider"></div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="row g-0">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="about-img image-reveal" data-aos="reveal">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&q=80&w=800" alt="Café Ambience">
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-content">
+                        <span class="label" data-aos="reveal">OUR STORY</span>
+                        <h2 class="split-chars">More Than Coffee, It's Community</h2>
+                        <p>Nestled in the heart of Bhimavaram, Brew & Beyond is a sanctuary for those who appreciate the finer notes in life. We source our beans from the highest altitudes, roasting them to perfection to ensure every cup is a masterpiece.</p>
+                        <p>Whether you're here for a quick morning pick-me-up or a long afternoon of productivity, our space is designed to inspire and comfort.</p>
+                        
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <i class="fa-solid fa-mug-hot stat-icon"></i>
+                                <div class="stat-info">
+                                    <h4 class="counter-stat" data-target="100">0</h4>
+                                    <p class="type-stat">CUPS DAILY</p>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fa-solid fa-medal stat-icon"></i>
+                                <div class="stat-info">
+                                    <div class="stars-stat star-fill-group">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <h4 class="counter-stat" data-target="1500">0</h4>
+                                    <p class="type-stat">HAPPY GUESTS</p>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fa-solid fa-leaf stat-icon"></i>
+                                <div class="stat-info">
+                                    <h4 class="type-stat-heading">Single Origin</h4>
+                                    <p>ORGANIC BEANS</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="label">DISCOVER</span>
+                <h2 class="split-chars">Our Signature Menu</h2>
+            </div>
+
+            <div class="menu-tabs-container">
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-filter="all">All</button>
+                    <button class="tab-btn" data-filter="hot">Hot Brews</button>
+                    <button class="tab-btn" data-filter="cold">Cold Refreshers</button>
+                    <button class="tab-btn" data-filter="food">Gourmet Food</button>
+                    <button class="tab-btn" data-filter="desserts">Desserts</button>
+                    <div class="tab-indicator"></div>
+                </div>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Hot Brews -->
+                <div class="menu-item" data-category="hot">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&q=80&w=800" alt="Flat White">
+                            <span class="badge">Classic</span>
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Flat White</h3>
+                                <span class="price">₹180</span>
+                            </div>
+                            <p>Double ristretto with silky micro-foam.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="hot">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=800" alt="Hazelnut Latte">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Hazelnut Latte</h3>
+                                <span class="price">₹220</span>
+                            </div>
+                            <p>Smooth espresso with toasted hazelnut notes.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="hot">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1610970878459-a0e464d7592b?auto=format&fit=crop&q=80&w=800" alt="Golden Milk">
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Golden Milk</h3>
+                                <span class="price">₹110</span>
+                            </div>
+                            <p>Anti-inflammatory blend of turmeric, ginger, and honey.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="hot">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1598679253544-2c97992403ea?auto=format&fit=crop&q=80&w=800" alt="Affogato">
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Affogato</h3>
+                                <span class="price">₹140</span>
+                            </div>
+                            <p>A shot of hot espresso poured over vanilla ice cream.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cold Refreshers -->
+                <div class="menu-item" data-category="cold">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&q=80&w=800" alt="Dalgona">
+                            <span class="badge">Popular</span>
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Cloud Coffee</h3>
+                                <span class="price">₹195</span>
+                            </div>
+                            <p>Fluffy whipped coffee atop chilled organic milk.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="cold">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&q=80&w=800" alt="Vietnamese Iced">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Hanoi Cold Brew</h3>
+                                <span class="price">₹230</span>
+                            </div>
+                            <p>Dark roast coffee with condensed milk & ice.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="cold">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&q=80&w=800" alt="Strawberry Matcha">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Pink Matcha</h3>
+                                <span class="price">₹260</span>
+                            </div>
+                            <p>Premium ceremonial matcha with strawberry puree.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="cold">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&q=80&w=800" alt="Coconut Cold Brew">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Coconut Cold Brew</h3>
+                                <span class="price">₹160</span>
+                            </div>
+                            <p>12-hour cold brew finished with coconut cream. Tropical escape.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gourmet Food -->
+                <div class="menu-item" data-category="food">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1593584785033-9c7604d0863f?auto=format&fit=crop&q=80&w=800" alt="Shakshuka">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Sun-Kissed Eggs</h3>
+                                <span class="price">₹350</span>
+                            </div>
+                            <p>Poached eggs in a spicy tomato and pepper sauce.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="food">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&q=80&w=800" alt="Pesto Pasta">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Basil Pesto Penne</h3>
+                                <span class="price">₹380</span>
+                            </div>
+                            <p>Hand-crushed basil pesto with toasted pine nuts.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="food">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&q=80&w=800" alt="Grilled Paneer Sandwich">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Grilled Paneer Sandwich</h3>
+                                <span class="price">₹180</span>
+                            </div>
+                            <p>Marinated paneer, caramelized onions, mint chutney, toasted bread.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="food">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&q=80&w=800" alt="Loaded Nachos">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Loaded Nachos</h3>
+                                <span class="price">₹200</span>
+                            </div>
+                            <p>Crispy nachos with cheese sauce, jalapeños, sour cream, salsa.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="food">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&q=80&w=800" alt="Waffles & Berries">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Waffles & Berries</h3>
+                                <span class="price">₹210</span>
+                            </div>
+                            <p>Belgian waffles, mixed berry compote, whipped cream, maple syrup.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&q=80&w=800" alt="Tiramisu">
+                            <span class="badge">Signature</span>
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Espresso Tiramisu</h3>
+                                <span class="price">₹320</span>
+                            </div>
+                            <p>Mascarpone layers soaked in our house espresso.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&q=80&w=800" alt="Chocolate Lava Cake">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Chocolate Lava Cake</h3>
+                                <span class="price">₹200</span>
+                            </div>
+                            <p>Warm dark chocolate cake, molten center, served with vanilla ice cream.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&q=80&w=800" alt="Cheesecake Slice">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Cheesecake Slice</h3>
+                                <span class="price">₹170</span>
+                            </div>
+                            <p>New York style, baked, with seasonal berry topping.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1590005024862-6b67679a29fb?auto=format&fit=crop&q=80&w=800" alt="Mango Panna Cotta">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Mango Panna Cotta</h3>
+                                <span class="price">₹160</span>
+                            </div>
+                            <p>Silky Italian dessert with fresh Alphonso mango coulis.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-card">
+                        <div class="menu-img">
+                            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&q=80&w=800" alt="Brownie Sundae">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="menu-info">
+                            <div class="name-price">
+                                <h3>Brownie Sundae</h3>
+                                <span class="price">₹180</span>
+                            </div>
+                            <p>Warm fudge brownie, two scoops vanilla ice cream, hot chocolate sauce.</p>
+                            <div class="card-action">
+                                <button class="btn btn-sm btn-primary order-btn-hover">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-50" data-aos="fade-up">
+                <a href="#" class="btn btn-outline shimmer">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery parallax-section" data-speed="0.2">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="label">MOMENTS</span>
+                <h2 class="split-chars">A Space Made for You</h2>
+            </div>
+
+            <div class="gallery-masonry">
+                <div class="gallery-item h-2" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800" alt="Café Interior">
+                    <div class="gallery-hover">
+                        <div class="gallery-icons">
+                            <i class="fa-solid fa-heart"></i>
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </div>
+                        <span class="gallery-caption">Main Lounge</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=800" alt="Coffee Brewing">
+                    <div class="gallery-hover">
+                        <span class="gallery-caption">Artisan Brewing</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&q=80&w=800" alt="Barista Work">
+                    <div class="gallery-hover">
+                        <span class="gallery-caption">Craftsmanship</span>
+                    </div>
+                </div>
+                <div class="gallery-item h-2" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=800" alt="Outdoor Seating">
+                    <div class="gallery-hover">
+                        <span class="gallery-caption">Garden Terrace</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&fit=crop&q=80&w=800" alt="Pastries">
+                    <div class="gallery-hover">
+                        <span class="gallery-caption">Fresh Bakes</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&q=80&w=800" alt="Latte Art">
+                    <div class="gallery-hover">
+                        <span class="gallery-caption">Signature Art</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="label">REVIEWS</span>
+                <h2 class="text-white split-chars">Loved by Our Community</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="flip-left">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"The best coffee experience in Bhimavaram. The ambience is world-class and the staff makes you feel like royalty."</p>
+                    <div class="author">
+                        <strong>Anitha Rao</strong>
+                        <span>Frequent Guest</span>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"I love their cold brews! It's my go-to spot for work-from-café days. Highly recommend the Tandoori Paneer sandwich."</p>
+                    <div class="author">
+                        <strong>Kiran Kumar</strong>
+                        <span>Software Engineer</span>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"A hidden gem. The attention to detail in their plating and the coffee notes is simply amazing. A must-visit!"</p>
+                    <div class="author">
+                        <strong>Sneha Verma</strong>
+                        <span>Food Blogger</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="contact-info">
+                        <span class="label">LOCATION</span>
+                        <h2 class="split-chars">Visit Our Sanctuary</h2>
+                        
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Find Us</h4>
+                                <p>Main Road, Bhimavaram, Andhra Pradesh - 534201</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <div>
+                                <h4>Hours</h4>
+                                <p>Mon - Fri: 8:00 AM - 10:00 PM<br>Sat - Sun: 9:00 AM - 11:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="social-icon"><i class="fa-solid fa-utensils"></i></a>
+                            <a href="#" class="social-icon"><i class="fa-solid fa-motorcycle"></i></a>
+                        </div>
+
+                        <a href="https://wa.me/919876543210" class="btn btn-whatsapp shimmer">
+                            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="contact-form-container">
+                        <h3 class="mb-30">Reserve a Table</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <input type="text" name="user_name" placeholder="Full Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" name="user_email" placeholder="Email Address" required>
+                            </div>
+                            <div class="row g-2">
+                                <div class="col-md-6 form-group">
+                                    <input type="date" name="date" required>
+                                </div>
+                                <div class="col-md-6 form-group">
+                                    <select name="guests" required>
+                                        <option value="" disabled selected>Number of Guests</option>
+                                        <option value="1">1 Guest</option>
+                                        <option value="2">2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4+ Guests</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <textarea name="message" placeholder="Special Requests (Optional)" rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 shimmer">Send Request</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-container" data-aos="fade-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15291.6883262645!2d81.51652135!3d16.5447669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a37d2f97486e92b%3A0xc3f83d978a3c63b2!2sBhimavaram%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1684000000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="logo glow-logo">Brew & Beyond</a>
+                    <p>"Every Cup Tells a Story"</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Brew & Beyond. All rights reserved.</p>
+                <p>Designed with ❤️ for Bhimavaram</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Message sent successfully!</div>
+
+    <!-- External Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
